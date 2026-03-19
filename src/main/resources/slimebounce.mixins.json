@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.farkas.slimebounce.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "slimebounce.refmap.json",
+  "mixins": [
+    "EntityMixin"
+  ],
+  "client": [],
+  "server": []
+}
